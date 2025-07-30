@@ -3,10 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" />
     <link rel="stylesheet" href="output.css">
     <title>Side Bar</title>
 </head>
 <body>
-
+    <aside class="sidebar">
+        <header class="sidebar-header">
+            <img src="assets/logo.png" alt="logo" class="header-logo">
+            <button class="sidebar-toggle">
+                <span class="material-symbols-rounded">chevron_left</span>
+            </button>
+        </header>
+        <div class="sidebar-content">
+            <form action="#" class="search-form">
+                <span class="material-symbols-rounded"> search </span>
+                <input type="search" id="" placeholder="search..." required>
+            </form>
+            <ul class="menu-list">
+                <li class="menu-item">
+                    <a href="#" class="menu-link">
+                        <span class="material-symbols-rounded"> dashboard </span>
+                        <span class="menu-lable"> Dashboard </span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#" class="menu-link">
+                        <span class="material-symbols-rounded"> insert_chart </span>
+                        <span class="menu-lable"> Analytics </span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#" class="menu-link">
+                        <span class="material-symbols-rounded"> notifications </span>
+                        <span class="menu-lable"> Notifications </span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#" class="menu-link">
+                        <span class="material-symbols-rounded"> star </span>
+                        <span class="menu-lable"> Favourites </span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#" class="menu-link">
+                        <span class="material-symbols-rounded"> storefront </span>
+                        <span class="menu-lable"> Product </span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#" class="menu-link">
+                        <span class="material-symbols-rounded"> group </span>
+                        <span class="menu-lable"> Customers </span>
+                    </a>
+                </li>
+                <li class="menu-item">
+                    <a href="#" class="menu-link">
+                        <span class="material-symbols-rounded"> settings </span>
+                        <span class="menu-lable"> Settings </span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </aside>
 </body>
 </html>
