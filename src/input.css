@@ -35,3 +35,32 @@
 .menu-link:active{
   background-color: darkmagenta;
 }
+
+.collapsed{
+  width: 90px;
+
+}
+.sidebar.collapsed .sidebar-header .header-logo{
+  opacity:0;
+  pointer-events: none;
+}
+
+.sidebar.collapsed .sidebar-header .sidebar-toggle{
+  height: 48px;
+  width: 50px;
+  transform: translateX(-2px);
+}
+.sidebar.collapsed .sidebar-header .sidebar-toggle span{
+  transform: rotate(180deg);
+}
+
+.sidebar.collapsed .menu-link .menu-lable{
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sidebar.collapsed :where(.theme-text, .theme-toggle-track) {
+  width: 0;
+  opacity: 0;
+  transition: all 0.2s ease;
+}
